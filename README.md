@@ -749,6 +749,7 @@
 | Ernie Bot | Baidu writing | https://yiyan.baidu.com |
 | Xiezuocat | Chinese proofreading | https://xiezuocat.com |
 | **ChatUp AI** | Free AI chatbot and writing assistant | https://chatup.ai |
+| ReMynd | Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints. | https://remyndai.com |
 
 ---
 
