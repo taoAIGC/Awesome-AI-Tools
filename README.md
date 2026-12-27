@@ -746,6 +746,7 @@
 | Notion AI | Note enhancement | https://notion.so |
 | Jasper | Marketing copy | https://jasper.ai |
 | Copy.ai | Copy generation | https://copy.ai |
+| Sofia | Social captions from WhatsApp photos | https://www.sofia-post.com/en |
 | Ernie Bot | Baidu writing | https://yiyan.baidu.com |
 | Xiezuocat | Chinese proofreading | https://xiezuocat.com |
 | **ChatUp AI** | Free AI chatbot and writing assistant | https://chatup.ai |
