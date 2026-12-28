@@ -704,6 +704,7 @@
 | Pika | Lightweight generation | https://pika.art |
 | Runway | Professional video | https://runwayml.com |
 | Luma | High quality | https://lumalabs.ai |
+| LobbyClip | Short AI duo videos from two photos of friends, couples or pets; paid credits from $4.99, with a limited trial | https://www.lobbyclip.com/ |
 | Kuaishou Kling | From Kuaishou | https://klingai.com |
 | Hailuo | ByteDance AI | https://hailuoai.com |
 | Vidu AI | High-quality text/image to video | https://vidu.ai |
